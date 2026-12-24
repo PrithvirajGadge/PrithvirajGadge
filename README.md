@@ -1,16 +1,27 @@
+
 <div align="center">
-  <img src="assets/profile-header.svg" alt="Prithviraj Gadge — Software Engineer" width="100%" />
+  <img src="assets/profile-header.svg" width="100%" alt="Prithviraj Gadge | Software Engineer" />
+
+  <br/>
+
+  <a href="https://www.linkedin.com/in/prithviraj-gadge-89a807338/">LinkedIn</a>
+  &nbsp;·&nbsp;
+    <a href="mailto:gadgeprithviraj@gmail.com">Email</a>
 </div>
 
+<br/>
+
 <div align="center">
-
-[LinkedIn](YOUR_LINKEDIN_URL) · [Portfolio](YOUR_PORTFOLIO_URL) · [Email](mailto:YOUR_EMAIL)
-
+  <img src="https://img.shields.io/badge/FOCUS-SOFTWARE_ENGINEERING-A3E635?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/INTEREST-AI_ENGINEERING-A3E635?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/LOCATION-PUNE,_INDIA-A3E635?style=flat-square&labelColor=0D1117" />
 </div>
 
 ---
 
-## 01 / ABOUT
+## <code>01 / ABOUT</code>
+
+<img align="right" width="120" src="https://github.com/PrithvirajGadge.png" alt="Profile picture" />
 
 I'm an Electronics & Telecommunication Engineering undergraduate at **MMCOE, Pune (2024–2028)**, focused on software engineering and building practical technology products.
 
@@ -21,26 +32,38 @@ I enjoy taking ideas from concept to implementation, working across the developm
 - Participating in competitive hackathons and engineering challenges.
 - Learning by building, experimenting, and shipping.
 
-**Current direction:** Software Development · Full-Stack Engineering · AI
+<br clear="right"/>
+
+<div align="center">
+
+**CURRENT DIRECTION**
+
+`Software Development` &nbsp; `Full-Stack Engineering` &nbsp; `AI`
+
+</div>
 
 ---
 
-## 02 / SELECTED WORK
+## <code>02 / SELECTED WORK</code>
 
-### CricBid-Pro
+### <img src="https://img.shields.io/badge/01-A3E635?style=flat-square&labelColor=0D1117" /> CricBid-Pro
+
 **Cricket Auction Platform**
 
 A platform for conducting interactive cricket auctions, building teams, and exploring auction statistics.
 
 - Auction management and player bidding.
 - Team building and auction analytics.
-- Designed with a focus on an engaging user experience.
+- Interactive auction experience.
 
 `React` `JavaScript` `Node.js` `MongoDB`
 
-[View repository](https://github.com/PrithvirajGadge/CricBid-Pro)
+[↗ View Repository](https://github.com/PrithvirajGadge/CricBid-Pro)
 
-### Physics Visual Lab
+---
+
+### <img src="https://img.shields.io/badge/02-A3E635?style=flat-square&labelColor=0D1117" /> Physics Visual Lab
+
 **Interactive Physics Learning Platform**
 
 A game-based learning experience that transforms physics concepts into interactive visual simulations.
@@ -49,9 +72,12 @@ A game-based learning experience that transforms physics concepts into interacti
 - Game-based learning and flashcards.
 - Step-by-step explanations and mistake feedback.
 
-[View repository](https://github.com/PrithvirajGadge/Physics-visual-lab)
+[↗ View Repository](https://github.com/PrithvirajGadge/Physics-visual-lab)
 
-### Mausam
+---
+
+### <img src="https://img.shields.io/badge/03-A3E635?style=flat-square&labelColor=0D1117" /> Mausam
+
 **Weather Intelligence Application**
 
 A location-aware weather application developed in the Smart India Hackathon project ecosystem.
@@ -62,9 +88,12 @@ A location-aware weather application developed in the Smart India Hackathon proj
 
 `React` `Vite` `Tailwind CSS` `Leaflet` `OpenWeather`
 
-[View repository](https://github.com/PrithvirajGadge/Mausam-sih2026)
+[↗ View Repository](https://github.com/PrithvirajGadge/Mausam-sih2026)
 
-### Vari Mitra
+---
+
+### <img src="https://img.shields.io/badge/04-A3E635?style=flat-square&labelColor=0D1117" /> Vari Mitra
+
 **Pilgrim Experience Solution**
 
 A technology concept focused on improving pilgrim coordination and on-ground awareness.
@@ -75,58 +104,97 @@ A technology concept focused on improving pilgrim coordination and on-ground awa
 
 `Flutter` `Supabase` `Leaflet`
 
-[Project link](YOUR_VARI_MITRA_URL)
+[↗ Project Link](YOUR_VARI_MITRA_URL)
 
 ---
 
-## 03 / RECOGNITION
+## <code>03 / RECOGNITION</code>
 
-| Achievement | Recognition |
-| :-- | :-- |
+<div align="center">
+
+<img src="https://img.shields.io/badge/4-HACKATHON_WINS-A3E635?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/3-FIRST_PLACE_FINISHES-A3E635?style=for-the-badge&labelColor=0D1117" />
+
+</div>
+
+| Competition | Recognition |
+|:--|:--|
 | Toycathon 2026 | 2nd Rank · National Level |
 | NLPC 2026 | 1st Rank |
 | DesignX | 1st Prize · National Level |
 | Varithon 2026 | 1st Prize · Track 1 |
 
-**4 Hackathon Wins · 3 First-Place Finishes**
+---
+
+## <code>04 / TECHNOLOGIES</code>
+
+<div align="center">
+
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js&theme=dark" />
+
+<br/><br/>
+
+**FRONTEND**
+
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark" />
+
+<br/><br/>
+
+**BACKEND & DATABASE**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase&theme=dark" />
+
+<br/><br/>
+
+**TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+
+</div>
 
 ---
 
-## 04 / TECHNOLOGIES
+## <code>05 / CURRENTLY EXPLORING</code>
 
-**Languages**  
-`C` `C++` `Java` `Python` `JavaScript`
+<div align="center">
 
-**Frontend**  
-`HTML` `CSS` `React` `Tailwind CSS`
+<img src="https://img.shields.io/badge/AI_ENGINEERING-A3E635?style=flat-square&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/LLM_APIs-A3E635?style=flat-square&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/FULL_STACK_DEVELOPMENT-A3E635?style=flat-square&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/SYSTEM_DESIGN-A3E635?style=flat-square&labelColor=0D1117" />
 
-**Backend & Database**  
-`Node.js` `Express.js` `MongoDB` `Supabase`
-
-**Tools**  
-`Git` `GitHub` `VS Code`
-
-**Exploring**  
-`AI Engineering` `LLM APIs`
+</div>
 
 ---
 
-## 05 / ENGINEERING PRINCIPLES
+## <code>06 / ENGINEERING PRINCIPLES</code>
 
-- Build to understand, not just to complete.
-- Prefer working solutions over unnecessary complexity.
-- Focus on fundamentals before frameworks.
-- Make products useful, usable, and reliable.
-- Keep learning. Keep shipping.
+```text
+01  Build to understand, not just to complete.
+02  Prefer working solutions over unnecessary complexity.
+03  Focus on fundamentals before frameworks.
+04  Make products useful, usable, and reliable.
+05  Keep learning. Keep shipping.
+```
 
 ---
 
 <div align="center">
 
-**BUILDING WHAT'S NEXT.**
+<img src="https://img.shields.io/badge/BUILDING_WHAT'S_NEXT-A3E635?style=for-the-badge&labelColor=0D1117" />
 
-Software Engineering · Pune, India
+<br/><br/>
 
-[GitHub](https://github.com/PrithvirajGadge) · [LinkedIn](YOUR_LINKEDIN_URL)
+**Software Engineering · Pune, India**
+
+<a href="https://github.com/PrithvirajGadge">GitHub</a>
+&nbsp;·&nbsp;
+<a href="YOUR_LINKEDIN_URL">LinkedIn</a>
+
+<br/>
+
+<sub>Designed with intent. Built with curiosity.</sub>
 
 </div>
