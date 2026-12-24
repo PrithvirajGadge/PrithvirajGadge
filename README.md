@@ -1,29 +1,16 @@
-\<!--
-&#x20; PRITHVIRAJ GADGE
-&#x20; GitHub Profile README
-\-->
+<div align="center">
+  <img src="assets/profile-header.svg" alt="Prithviraj Gadge — Software Engineer" width="100%" />
+</div>
 
-\<div align="center">
+<div align="center">
 
-# PRITHVIRAJ GADGE
+[LinkedIn](YOUR_LINKEDIN_URL) · [Portfolio](YOUR_PORTFOLIO_URL) · [Email](mailto:YOUR_EMAIL)
 
-### SOFTWARE ENGINEER
-
-Building products. Solving problems. Engineering ideas into reality.
-
-\<br/>
-
-[LinkedIn](YOUR_LINKEDIN_URL) · [Portfolio](YOUR_PORTFOLIO_URL) · [Email](mailto\:YOUR_EMAIL)
-
-\<br/>
-
-
-
-\</div>
+</div>
 
 ---
 
-## `01` / ABOUT
+## 01 / ABOUT
 
 I'm an Electronics & Telecommunication Engineering undergraduate at **MMCOE, Pune (2024–2028)**, focused on software engineering and building practical technology products.
 
@@ -38,10 +25,9 @@ I enjoy taking ideas from concept to implementation, working across the developm
 
 ---
 
-## `02` / SELECTED WORK
+## 02 / SELECTED WORK
 
 ### CricBid-Pro
-
 **Cricket Auction Platform**
 
 A platform for conducting interactive cricket auctions, building teams, and exploring auction statistics.
@@ -52,12 +38,9 @@ A platform for conducting interactive cricket auctions, building teams, and expl
 
 `React` `JavaScript` `Node.js` `MongoDB`
 
-[Repository →](https://github.com/PrithvirajGadge/CricBid-Pro)
-
----
+[View repository](https://github.com/PrithvirajGadge/CricBid-Pro)
 
 ### Physics Visual Lab
-
 **Interactive Physics Learning Platform**
 
 A game-based learning experience that transforms physics concepts into interactive visual simulations.
@@ -66,12 +49,9 @@ A game-based learning experience that transforms physics concepts into interacti
 - Game-based learning and flashcards.
 - Step-by-step explanations and mistake feedback.
 
-[Repository →](https://github.com/PrithvirajGadge/Physics-visual-lab)
-
----
+[View repository](https://github.com/PrithvirajGadge/Physics-visual-lab)
 
 ### Mausam
-
 **Weather Intelligence Application**
 
 A location-aware weather application developed in the Smart India Hackathon project ecosystem.
@@ -82,12 +62,9 @@ A location-aware weather application developed in the Smart India Hackathon proj
 
 `React` `Vite` `Tailwind CSS` `Leaflet` `OpenWeather`
 
-[Repository →](https://github.com/PrithvirajGadge/Mausam-sih2026)
-
----
+[View repository](https://github.com/PrithvirajGadge/Mausam-sih2026)
 
 ### Vari Mitra
-
 **Pilgrim Experience Solution**
 
 A technology concept focused on improving pilgrim coordination and on-ground awareness.
@@ -98,48 +75,43 @@ A technology concept focused on improving pilgrim coordination and on-ground awa
 
 `Flutter` `Supabase` `Leaflet`
 
-[Project →](YOUR_VARI_MITRA_URL)
+[Project link](YOUR_VARI_MITRA_URL)
 
 ---
 
-## `03` / RECOGNITION
+## 03 / RECOGNITION
 
-| Achievement    | Recognition                   |
-| :------------- | :---------------------------- |
-| Toycathon 2026 | 🥈 2nd Rank · National Level  |
-| NLPC 2026      | 🥇 1st Rank                   |
-| DesignX        | 🥇 1st Prize · National Level |
-| Varithon 2026  | 🥇 1st Prize · Track 1        |
+| Achievement | Recognition |
+| :-- | :-- |
+| Toycathon 2026 | 2nd Rank · National Level |
+| NLPC 2026 | 1st Rank |
+| DesignX | 1st Prize · National Level |
+| Varithon 2026 | 1st Prize · Track 1 |
 
 **4 Hackathon Wins · 3 First-Place Finishes**
 
 ---
 
-## `04` / TECHNOLOGIES
+## 04 / TECHNOLOGIES
 
-**Languages**
-
+**Languages**  
 `C` `C++` `Java` `Python` `JavaScript`
 
-**Frontend**
-
+**Frontend**  
 `HTML` `CSS` `React` `Tailwind CSS`
 
-**Backend & Database**
-
+**Backend & Database**  
 `Node.js` `Express.js` `MongoDB` `Supabase`
 
-**Tools**
+**Tools**  
+`Git` `GitHub` `VS Code`
 
-`Git` `GitHub` `VS Code`&#x20;
-
-**Exploring**
-
-`AI Engineering` `LLM APIs`&#x20;
+**Exploring**  
+`AI Engineering` `LLM APIs`
 
 ---
 
-## `05` / ENGINEERING PRINCIPLES
+## 05 / ENGINEERING PRINCIPLES
 
 - Build to understand, not just to complete.
 - Prefer working solutions over unnecessary complexity.
@@ -149,12 +121,12 @@ A technology concept focused on improving pilgrim coordination and on-ground awa
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### BUILDING WHAT'S NEXT.
+**BUILDING WHAT'S NEXT.**
 
 Software Engineering · Pune, India
 
 [GitHub](https://github.com/PrithvirajGadge) · [LinkedIn](YOUR_LINKEDIN_URL)
 
-\</div>
+</div>
