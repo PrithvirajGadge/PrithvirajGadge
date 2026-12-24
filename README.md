@@ -226,11 +226,11 @@ I'm interested in collaborating on software products, AI applications, hackathon
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
+<a href="https://www.linkedin.com/in/prithviraj-gadge-89a807338/">
   <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-A3E635?style=for-the-badge&logo=linkedin&logoColor=0D1117"/>
 </a>
 
-<a href="mailto:YOUR-EMAIL">
+<a href="mailto:gadgeprithviraj@gmail.com">
   <img src="https://img.shields.io/badge/GET_IN_TOUCH-A3E635?style=for-the-badge&logo=gmail&logoColor=0D1117"/>
 </a>
 
